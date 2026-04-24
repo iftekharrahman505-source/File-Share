@@ -1,0 +1,6 @@
+{
+  "name": "FlashShare",
+  "description": "Instant cross-device file and text sharing with zero-lag synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["File Transfer", "Real-time Messaging"]
+}
